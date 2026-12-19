@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the associated CAMR-DWA manuscript and the exact research-data version when available."
+title: "CAMR-DWA: Contour-Aware Multimodal Risk Fusion for Dynamic Robot Navigation"
+type: software
+authors:
+  - given-names: Shengzhe
+    family-names: Jin
+    affiliation: Zhejiang University of Technology
+  - given-names: Minghao
+    family-names: Zhou
+    affiliation: Zhejiang University of Technology
+  - given-names: Hongming
+    family-names: Chen
+    affiliation: Zhejiang University of Technology
+  - given-names: Ge
+    family-names: Guan
+    affiliation: Zhejiang University of Technology
+  - given-names: Jingyi
+    family-names: Wu
+    affiliation: Zhejiang University of Technology

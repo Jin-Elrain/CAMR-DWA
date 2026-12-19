@@ -1,0 +1,47 @@
+# NEVER add private weights, locally licensed nuScenes, or generated outputs.
+__pycache__/
+*.py[cod]
+.env
+*.pem
+*.key
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.zip
+*.gz
+Trajectory/data/raw/
+Trajectory/data/processed/
+Trajectory/data/manifests/
+Trajectory/data/reports/
+paper_results/
+recomputed_results/
+generated_figures/
+DWA/output/
+RAP/output/
+# Historical snapshots are distributed as the separate release archive.
+Trajectory/*/runs/
+Trajectory/transformer/experiments_v2/
+Trajectory/transformer/multimodal_v2/
+Trajectory/transformer/single_v2/
+DWA/adoptions/
+DWA/CURRENT_DEVELOPMENT.json
+.DS_Store
+
+# Independent re-training/re-evaluation outputs (may require local licensed inputs).
+independent_runs/
+official_validation_results/
+
+# Local environments and temporary artifacts.
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.safetensors
+*.pkl
+*.pickle
+*.onnx
+*.h5
+*.hdf5
+*.log

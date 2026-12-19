@@ -1,0 +1,86 @@
+{
+  "protocol": "paper_selected_configuration_v1",
+  "controller": {
+    "robot_radius_m": 0.3,
+    "pedestrian_radius_m": 0.3,
+    "max_speed_m_s": 1.0,
+    "max_yaw_rate_rad_s": 1.2,
+    "linear_acceleration_m_s2": 0.5,
+    "angular_acceleration_rad_s2": 2.4,
+    "control_dt_s": 0.1,
+    "rollout_dt_s": 0.1,
+    "execution_dt_s": 0.02,
+    "horizon_s": 3.0,
+    "safety_margin_m": 0.2,
+    "goal_tolerance_m": 0.3,
+    "max_episode_s": 40.0,
+    "goal_scale_m": 14.0,
+    "exposure_sigma_m": 0.5,
+    "speed_samples": 11,
+    "yaw_samples": 21,
+    "workspace": [
+      -7.0,
+      7.0,
+      -7.0,
+      7.0
+    ]
+  },
+  "weights": {
+    "goal": 0.7,
+    "heading": 0,
+    "speed": 0.3,
+    "risk": 8.0
+  },
+  "risk": {
+    "horizon_s": 3.0,
+    "buffer_base_m": 0.5,
+    "buffer_growth_m_per_s": 0.05,
+    "pedestrian_radius_m": 0.3,
+    "query_chunk_size": 4096,
+    "mode_temperature": 1.0
+  },
+  "policy": {
+    "safety_check": "execution_braking",
+    "margin_recovery": true,
+    "normalized_scores": true,
+    "guide_enabled": false,
+    "guide_update_s": 0.5,
+    "guide_stall_window_s": 2.0,
+    "guide_stall_progress_m": 0.15,
+    "guide_neighbor_m": 4.0,
+    "guide_line_clearance_m": 0.5,
+    "guide_goal_disable_m": 0.6,
+    "guide_extra_margin_m": 0.2,
+    "guide_switch_penalty_m": 0.5,
+    "guide_reached_m": 0.4,
+    "guide_clear_release_s": 0.5,
+    "guide_segment_spacing_m": 0.02,
+    "full_rollout_workspace": true,
+    "final_goal_progress": false,
+    "prediction_risk_guide": false
+  },
+  "environment_seeds": [
+    5000,
+    5001,
+    5002,
+    5003,
+    5004,
+    5005,
+    5006,
+    5007,
+    5008,
+    5009
+  ],
+  "model_seeds": [
+    20260801,
+    20260802,
+    20260803
+  ],
+  "conditions": [
+    "straight",
+    "yield",
+    "left",
+    "right"
+  ],
+  "source": "DWA/output/frozen_confirmation_20261015_2359/experiment_plan.json, phases[0]"
+}

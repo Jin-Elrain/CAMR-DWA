@@ -1,0 +1,5 @@
+# Exact locked manuscript PDF rendering environment: Python 3.13.9.
+# For archived Figure 2 predictions or synthetic Figures 3/4; no PyTorch needed.
+numpy==2.3.5
+scipy==1.16.3
+matplotlib==3.10.6
