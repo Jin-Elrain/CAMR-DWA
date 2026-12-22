@@ -38,7 +38,7 @@ configuration only, and is intended to accompany the curated research-data
 Version 2 (not published yet). The original published Version 1 remains at
 [10.17632/v92vcgvfr4.1](https://doi.org/10.17632/v92vcgvfr4.1). For the original data archive, use the matching [v1.0.0 source tree](https://github.com/Jin-Elrain/CAMR-DWA/tree/v1.0.0) and [v1.0.0 release asset](https://github.com/Jin-Elrain/CAMR-DWA/releases/tag/v1.0.0); the new curated data format is not compatible with the original verifier.
 See [release scope and parameter selection](docs/RELEASE_SCOPE.md) for the
-selection rule, sensitivity summary, and difference from the original.
+comparison scope, selection protocol, and provenance.
 
 - `CAMR-DWA_selected_results_v2.zip`: final model configurations, scene
   splits, archived Table 4–6 evidence, all 2,240 final-setting episodes,
