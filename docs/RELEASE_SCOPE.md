@@ -17,15 +17,11 @@ evaluation on separate environment seeds from the same artificial scenario gener
 The reported comparison is conditional on that selected configuration; shared
 parameters do not establish method-neutral tuning.
 
-On the same confirmation population, the earlier predictive setting yielded Top-1
-success 93.57% and multimodal success 91.31%, whereas the selected common setting
-yielded 94.76% and 99.05%, respectively. This sensitivity comparison is important
-for interpreting the navigation conclusions. Exhaustive development search grids,
-per-candidate outputs and the other 2,240 historical/comparator episode records
-are not included in the curated distribution; original Version 1 and the author
-archive preserve them. The exact original replay on all 4,480 episodes should
-be evaluated using the original record rather than treating this curated subset
-as a replacement for its immutable original provenance.
+The method ordering is configuration-dependent: an earlier predictive setting
+favored Top-1 over multimodal success on the same confirmation population.
+Version 1 preserves the quantitative sensitivity comparison and full development
+and confirmation evidence. This curated subset is not a replacement for the
+original record.
 
 For prediction, the original internal validation was used for model selection.
 The final formal runs for the selected architectures and seeds are retained;
