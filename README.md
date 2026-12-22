@@ -57,7 +57,7 @@ multimodal was not the best, are preserved. See
 
 - GitHub source repository: [CAMR-DWA](https://github.com/Jin-Elrain/CAMR-DWA).
 - GitHub Release: [v1.0.0](https://github.com/Jin-Elrain/CAMR-DWA/releases/tag/v1.0.0).
-- Mendeley Data (Version 1): [10.17632/v92vcgvfr4.1](https://doi.org/10.17632/v92vcgvfr4.1). The dataset has been submitted for publication and is currently under moderation; the DOI is reserved but not yet active.
+- Mendeley Data (Version 1): [10.17632/v92vcgvfr4.1](https://doi.org/10.17632/v92vcgvfr4.1). The dataset is published and publicly available.
 
 Verify the exact original source and results (Python standard library only):
 
