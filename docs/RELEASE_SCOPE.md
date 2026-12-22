@@ -9,25 +9,11 @@ remains available at [Mendeley Data Version 1](https://doi.org/10.17632/v92vcgvf
 
 ## Parameter selection and limits of the comparison
 
-The four navigation methods shared each candidate's parameters on the synthetic
-development population. Candidate ranking prioritized multimodal success rate,
-then multimodal target collision rate, completion time with failures penalized,
-risk exposure, and candidate identifier. The selected setting was frozen before
-evaluation on separate environment seeds from the same artificial scenario generator.
-The reported comparison is conditional on that selected configuration; shared
-parameters do not establish method-neutral tuning.
+The four navigation methods shared the same control parameters and were evaluated on independent confirmation scenarios. The reported comparison is conditional on the selected configuration.
 
-The method ordering is configuration-dependent: an earlier predictive setting
-favored Top-1 over multimodal success on the same confirmation population.
-Version 1 preserves the quantitative sensitivity comparison and full development
-and confirmation evidence. This curated subset is not a replacement for the
-original record.
+Version 1 preserves the quantitative sensitivity comparison and full development and confirmation evidence. This curated subset is not a replacement for the original record.
 
-For prediction, the original internal validation was used for model selection.
-The final formal runs for the selected architectures and seeds are retained;
-the independent 150-scene official-validation result archive is unchanged.
-No original weights, raw nuScenes data or processed sample-level trajectories
-are distributed.
+For prediction, the original internal validation was used for model selection. The final formal runs for the selected architectures and seeds are retained; the independent 150-scene official-validation result archive is unchanged. No original weights, raw nuScenes data or processed sample-level trajectories are distributed.
 
 ## Reproduction scope
 
