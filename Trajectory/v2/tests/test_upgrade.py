@@ -11,7 +11,6 @@ from Trajectory.v2.contract import (PROJECT_ROOT, FRAME, MODEL_VERSION, FUTURE_O
 from Trajectory.v2.models import SingleTrajectoryTransformer, MultiTrajectoryTransformer, InteractionTransformer, RecurrentPredictor
 from Trajectory.v2.metrics import multimodal_loss, evaluate, selection_key
 from Trajectory.v2.dataset import balanced_sampler, TrajectoryDataset
-from Trajectory.v2.experiment import grid
 from Trajectory.v2.training import default_config, cv_predict
 from Trajectory.v2.prepare import materialize_scene, target_reason
 from Trajectory.data.prepare_v1 import SceneView
@@ -165,16 +164,12 @@ class ModelAndMetricTests(unittest.TestCase):
         self.assertAlmostEqual(m["minade_6_m"],.5)
         self.assertEqual(m["minfde_6_m"],1)
 
-    def test_balance_and_shared_search_grid(self):
+    def test_balanced_sampler(self):
         kinds=np.array([0]*9000+[1]*1000)
         sampler=balanced_sampler(kinds,7)
         sampled=kinds[list(sampler)]
         self.assertEqual(len(sampled),len(kinds))
         self.assertLess(abs(sampled.mean()-.5),.03)
-        single,multi=grid("transformer_single"),grid("transformer_multi")
-        self.assertEqual((len(single),len(multi)),(9,27))
-        shape=lambda c:(c["width"],c["heads"],c["temporal_layers"],c["agent_layers"],c["feedforward"])
-        self.assertEqual({shape(c) for c in single},{shape(c) for c in multi})
 
     def test_cv_uses_all_seven_positions(self):
         history=np.zeros((1,7,2)); history[0,:,1]=HISTORY_OFFSETS_S*2
@@ -249,12 +244,9 @@ class IntegrationTests(unittest.TestCase):
 
     def test_formal_cpu_guards_before_dataset_access(self):
         from Trajectory.v2.training import run
-        from Trajectory.v2.experiment import run_experiment
         with patch("torch.cuda.is_available", return_value=False), patch("Trajectory.v2.training.TrajectoryDataset") as loader:
             with self.assertRaisesRegex(RuntimeError, "requires CUDA"):
                 run("transformer_multi")
-            with self.assertRaisesRegex(RuntimeError, "requires CUDA"):
-                run_experiment()
             loader.assert_not_called()
 
 

@@ -144,7 +144,11 @@ def preflight(args):
                 and info["model"] == config["model"], "not a fixed paper run: " + folder)
         require(info["data_manifest_sha256"] == sha(dev) and info["preprocessing_config_sha256"] == sha(pre), "run split mismatch")
         for src, digest in info["source_sha256"].items():
-            require((ROOT / src).is_file() and sha(ROOT / src) == digest, "model source changed: " + src)
+            # The development-search entry point is not part of the curated runtime.
+            # For exact original-model provenance, obtain that original source from the
+            # authorized original snapshot. Never waive the original hash check.
+            source = archived / src if src == "Trajectory/v2/experiment.py" else ROOT / src
+            require(source.is_file() and sha(source) == digest, "original model source missing or changed: " + src)
         cp = None if config["model"] == "CV" else verified(folder + "/best.pt")
         require(cp is None or sha(cp) == info["checkpoint_sha256"], "checkpoint mismatch: " + folder)
         runs.append((folder, config, cp))

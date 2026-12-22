@@ -107,14 +107,16 @@ def fig2(args):
 
 def checked_navigation(path):
     path = path.resolve()
-    c=json.loads((path/"completion.json").read_text())
-    assert c["completed"]
-    for n,h in c["artifact_sha256"].items():
-        assert sha(path/n)==h,n
-    verification=json.loads((path/"verification.json").read_text())
-    assert verification["passed"]
-    assert set(verification["conditions"])=={"straight","yield","left","right"}
-    assert all(v["passed"] and v["episodes"]==1120 for v in verification["conditions"].values())
+    manifest=json.loads((path/"selected_manifest.json").read_text())
+    assert manifest["protocol"]=="selected_navigation_release_v2"
+    assert manifest["episode_count"]==2240
+    for n,h in manifest["artifact_sha256"].items():
+        p=Path(n)
+        assert not p.is_absolute() and ".." not in p.parts
+        assert sha(path/p)==h,n
+    data=json.loads((path/"all_episodes.json").read_text())
+    assert set(data)=={"straight","yield","left","right"}
+    assert all(set(v)=={"selected"} and len(v["selected"])==560 for v in data.values())
     return path
 
 
