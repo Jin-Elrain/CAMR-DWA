@@ -1,9 +1,11 @@
-# Selected-setting release: scope and scientific transparency (draft)
+# Selected-setting release: scope and scientific transparency
 
 This curated release contains the frozen final runtime and the 2,240 selected-setting
 confirmation episodes used for the paper, the archived prediction/density results,
 and the independent 150-scene official nuScenes validation results. It is a derived
-subset of the original public Version 1 archive, not a new experiment; no selected-setting
+subset of the original public Version 1 archive, not a new experiment. The curated
+data are published as [Mendeley Data Version 2](https://doi.org/10.17632/v92vcgvfr4.2);
+no selected-setting
 episode value or reported table value has been changed. The earlier public record
 remains available at [Mendeley Data Version 1](https://doi.org/10.17632/v92vcgvfr4.1).
 
