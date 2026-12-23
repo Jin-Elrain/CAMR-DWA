@@ -33,9 +33,11 @@ them as passing.
 
 ## 2. Data and experiment records
 
-This is the draft selected-setting distribution. It contains the final paper
-configuration only, and is intended to accompany the curated research-data
-Version 2 (not published yet). The original published Version 1 remains at
+This selected-setting release contains the final paper configuration and
+accompanies the published curated research-data Version 2:
+[10.17632/v92vcgvfr4.2](https://doi.org/10.17632/v92vcgvfr4.2)
+([Mendeley Data](https://data.mendeley.com/datasets/v92vcgvfr4/2)).
+The original published Version 1 remains at
 [10.17632/v92vcgvfr4.1](https://doi.org/10.17632/v92vcgvfr4.1). For the original data archive, use the matching [v1.0.0 source tree](https://github.com/Jin-Elrain/CAMR-DWA/tree/v1.0.0) and [v1.0.0 release asset](https://github.com/Jin-Elrain/CAMR-DWA/releases/tag/v1.0.0); the new curated data format is not compatible with the original verifier.
 See [release scope and parameter selection](docs/RELEASE_SCOPE.md) for the
 comparison scope, selection protocol, and provenance.
@@ -152,4 +154,6 @@ an authorized original source snapshot (see release scope).
 
 See `NOTICE.md` for dataset attribution and license separation. The software
 license in this repository does not cover third-party data, result archives or weights.
-Cite the manuscript and the research-data version when available.
+Cite the manuscript and the corresponding published research-data version.
+For this selected-setting release, cite Jin, Shengzhe (2026), Mendeley Data,
+Version 2, [doi:10.17632/v92vcgvfr4.2](https://doi.org/10.17632/v92vcgvfr4.2).
